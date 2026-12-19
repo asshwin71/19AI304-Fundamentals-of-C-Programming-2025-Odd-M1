@@ -25,8 +25,37 @@ To build a C program that prints integer, float,character, and string literals o
    
 ### Step 4: 
    Stop
-# Program:
-# Output:
+# Program#include <stdio.h>
+
+int main() {
+    int i;
+    float f;
+    char c;
+    char s[50];
+
+    printf("Enter an integer: ");
+    scanf("%d", &i);
+
+    printf("Enter a float: ");
+    scanf("%f", &f);
+
+    printf("Enter a character: ");
+    scanf(" %c", &c); // Space before %c ignores the leftover newline character
+
+    printf("Enter a string: ");
+    scanf(" %[^\n]", s); // Reads string with spaces until Enter is pressed
+
+    printf("\n--- Output ---\n");
+    printf("Integer: %d | Size: %zu bytes\n", i, sizeof(i));
+    printf("Float: %.2f | Size: %zu bytes\n", f, sizeof(f));
+    printf("Character: %c | Size: %zu byte\n", c, sizeof(c));
+    printf("String: %s | Size: %zu bytes\n", s, sizeof(s));
+
+    return 0;
+}
+
+# Output:<img width="1253" height="680" alt="WhatsApp Image 2026-12-19 at 8 38 29 PM" src="https://github.com/user-attachments/assets/1a076223-c118-4ffa-80cf-6dc9b46a5186" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -56,8 +85,28 @@ Thus, the program was implemented and executed successfully, and the required ou
   Use `printf()` to display the values of `PI` and `DAYS`.     
 ### Step 6:  
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+#define PI 3.14159
+
+int main() {
+    const int DAYS = 7;
+    float radius, area;
+
+    printf("Enter the radius of a circle: ");
+    scanf("%f", &radius);
+
+    area = PI * radius * radius;
+
+    printf("\n--- Output ---\n");
+    printf("Value of macro constant PI: %.5f\n", PI);
+    printf("Value of constant variable DAYS: %d\n", DAYS);
+    printf("Area of circle with radius %.2f: %.2f\n", radius, area);
+
+    return 0;
+}
+# Output:<img width="1261" height="693" alt="WhatsApp Image 2026-12-19 at 8 45 33 PM" src="https://github.com/user-attachments/assets/b8cbcd0e-9eb4-4f56-b228-82b7baf349ba" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -80,8 +129,36 @@ Thus, the program was implemented and executed successfully, and the required ou
    Display their values using printf().
 ### Step 5:    
    Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    int i;
+    float f;
+    double d;
+    char c;
+
+    printf("Enter an integer: ");
+    scanf("%d", &i);
+
+    printf("Enter a float: ");
+    scanf("%f", &f);
+
+    printf("Enter a double: ");
+    scanf("%lf", &d);
+
+    printf("Enter a character: ");
+    scanf(" %c", &c); // Space before %c ignores the leftover newline character
+
+    printf("\n--- Output ---\n");
+    printf("Integer: %d\n", i);
+    printf("Float: %.2f\n", f);
+    printf("Double: %.6lf\n", d);
+    printf("Character: %c\n", c);
+
+    return 0;
+}
+# Output:<img width="1225" height="585" alt="WhatsApp Image 2026-12-19 at 8 52 22 PM" src="https://github.com/user-attachments/assets/eb3b9500-c64e-4cb5-8581-b2f80432e40d" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -119,8 +196,38 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the results of all operations using printf().
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("\n--- Arithmetic Operations ---\n");
+    printf("Sum (a + b): %d\n", a + b);
+    printf("Difference (a - b): %d\n", a - b);
+    printf("Product (a * b): %d\n", a * b);
+    if (b != 0) {
+        printf("Quotient (a / b): %d\n", a / b);
+        printf("Remainder (a %% b): %d\n", a % b);
+    } else {
+        printf("Division and remainder by zero are undefined.\n");
+    }
+
+    printf("\n--- Bitwise Operations ---\n");
+    printf("AND (a & b): %d\n", a & b);
+    printf("OR (a | b): %d\n", a | b);
+    printf("XOR (a ^ b): %d\n", a ^ b);
+    printf("Left shift (a << b): %d\n", a << b);
+    printf("Right shift (a >> b): %d\n", a >> b);
+    printf("NOT (~a): %d\n", ~a);
+    printf("NOT (~b): %d\n", ~b);
+
+    return 0;
+}
+# Output:<img width="1271" height="701" alt="WhatsApp Image 2026-12-19 at 8 55 52 PM" src="https://github.com/user-attachments/assets/0ddc0109-7030-4229-8da0-ac84702691c9" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -164,8 +271,27 @@ Thus, the program was implemented and executed successfully, and the required ou
    Print "Special Symbol".
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    char ch;
+
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+
+    printf("\n--- Output ---\n");
+    (ch >= '0' && ch <= '9') ? printf("Digit\n") :
+    ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
+        ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+          ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U')
+            ? printf("Vowel\n")
+            : printf("Consonant\n"))
+    : printf("Special Symbol\n");
+
+    return 0;
+}
+# Output:<img width="1266" height="698" alt="WhatsApp Image 2026-12-19 at 9 00 05 PM" src="https://github.com/user-attachments/assets/7bea8040-60fd-4254-b5cf-8c7602fbbdfc" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
