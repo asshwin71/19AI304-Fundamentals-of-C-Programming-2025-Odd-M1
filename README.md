@@ -292,7 +292,8 @@ int main() {
 
     return 0;
 }
-# Output:<img width="595" height="555" alt="Screenshot 2026-12-19 205429" src="https://github.com/user-attachments/assets/e2296ca9-75a8-424b-af1f-050745bb2bfa" />
+# Output:<img width="609" height="348" alt="Screenshot 2026-12-19 205838" src="https://github.com/user-attachments/assets/e1b05eed-f1f5-4e47-af6d-6f33156b8524" />
+
 
 
 # Result: 
