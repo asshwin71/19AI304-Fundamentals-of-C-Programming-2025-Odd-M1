@@ -54,7 +54,7 @@ int main() {
     return 0;
 }
 
-# Output:<img width="1253" height="680" alt="WhatsApp Image 2026-12-19 at 8 38 29 PM" src="https://github.com/user-attachments/assets/1a076223-c118-4ffa-80cf-6dc9b46a5186" />
+# Output:<img width="548" height="385" alt="Screenshot 2026-12-19 203416" src="https://github.com/user-attachments/assets/fe21b260-92c6-4e47-acd8-ba2e3e958c2b" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -105,7 +105,8 @@ int main() {
 
     return 0;
 }
-# Output:<img width="1261" height="693" alt="WhatsApp Image 2026-12-19 at 8 45 33 PM" src="https://github.com/user-attachments/assets/b8cbcd0e-9eb4-4f56-b228-82b7baf349ba" />
+# Output:<img width="573" height="316" alt="Screenshot 2026-12-19 204353" src="https://github.com/user-attachments/assets/cd1fe047-344b-482e-99ce-44268f898c10" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -157,7 +158,7 @@ int main() {
 
     return 0;
 }
-# Output:<img width="1225" height="585" alt="WhatsApp Image 2026-12-19 at 8 52 22 PM" src="https://github.com/user-attachments/assets/eb3b9500-c64e-4cb5-8581-b2f80432e40d" />
+# Output:<img width="575" height="344" alt="Screenshot 2026-12-19 205038" src="https://github.com/user-attachments/assets/6bfa3be6-dc35-4aae-b79e-40ff2846a501" />
 
 # Result: 
 
@@ -226,7 +227,8 @@ int main() {
 
     return 0;
 }
-# Output:<img width="1271" height="701" alt="WhatsApp Image 2026-12-19 at 8 55 52 PM" src="https://github.com/user-attachments/assets/0ddc0109-7030-4229-8da0-ac84702691c9" />
+# Output:<img width="595" height="555" alt="Screenshot 2026-12-19 205429" src="https://github.com/user-attachments/assets/c08cccd5-0c96-436f-be35-955a769b6bdb" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -290,7 +292,8 @@ int main() {
 
     return 0;
 }
-# Output:<img width="1266" height="698" alt="WhatsApp Image 2026-12-19 at 9 00 05 PM" src="https://github.com/user-attachments/assets/7bea8040-60fd-4254-b5cf-8c7602fbbdfc" />
+# Output:<img width="595" height="555" alt="Screenshot 2026-12-19 205429" src="https://github.com/user-attachments/assets/e2296ca9-75a8-424b-af1f-050745bb2bfa" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
